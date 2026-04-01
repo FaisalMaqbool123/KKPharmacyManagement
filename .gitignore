@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Credentials and sensitive files
+oauth_credentials.json
+credentials.json
+token.json
+.env
+.env.for_windows
+last_backup_time.json
+qr_code.png
+
+# PyInstaller
+build/
+dist/
+dist_obfuscated/
+dist_final/
+build_temp/
+*.spec
+
+# PyArmor
+.pyarmor/
+*.pyx
+
+# Database
+*.db
+*.db-journal
+
+# Invoices
+invoices/*.pdf
+
+# Reports (generated PDFs)
+reports/*.pdf
+
+# Backups
+backups/*.db
+
+# License
+license.dat
+*.dat
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary
+temp/
+tmp/
+
+# Archives and distribution files
+*.tar.gz
+*.zip
+*.deb
+
+# Build scripts (keep only essential ones)
+C:/

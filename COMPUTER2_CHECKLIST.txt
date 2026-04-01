@@ -1,0 +1,122 @@
+═══════════════════════════════════════════════════════════════
+  COMPUTER 2 SETUP CHECKLIST - KK Pharmacy
+═══════════════════════════════════════════════════════════════
+
+Follow these steps on your second Windows computer:
+
+□ Step 1: Copy Files
+  └─ Copy pharmacy_app.exe to Computer 2
+  └─ Copy .env.for_windows to Computer 2 (optional - makes it easier)
+
+□ Step 2: Create .env File
+
+  Option A (Easy - if you copied .env.for_windows):
+    └─ Rename ".env.for_windows" to ".env"
+
+  Option B (Manual):
+    └─ Right-click in folder → New → Text Document
+    └─ Rename to ".env" (not .env.txt!)
+    └─ Open .env file in Notepad
+    └─ Paste the following 3 lines:
+
+┌───────────────────────────────────────────────────────────┐
+│ TURSO_DATABASE_URL=libsql://pharmacy-faisal6184.aws-ap-northeast-1.turso.io
+│ TURSO_AUTH_TOKEN=eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3NzM3MzE2NjMsImlkIjoiMDE5Y2ZhYTQtY2UwMS03NGQ5LWFjM2QtMWJhYTFhMjUyMDI1IiwicmlkIjoiMGJkOGU4ODctMGY4OC00NDI4LWE5YzItODMxZDA0ZTdiOGVhIn0.weC7RzJYXEUxhOpocR4Y49Iixgby9q4bJ7AmRHn381HN2eKh4_2KwYMH1EVACEvhZkOetmhF_Fl4MgWKtawSAA
+│ DB_MODE=cloud
+└───────────────────────────────────────────────────────────┘
+
+    └─ Save and close
+
+□ Step 3: Verify Folder Structure
+  Your folder should look like:
+
+  📁 C:\YourFolder\
+    ├── pharmacy_app.exe    ✓
+    └── .env                ✓
+
+□ Step 4: Run the App
+  └─ Double-click pharmacy_app.exe
+  └─ Wait a moment for cloud connection
+  └─ You should see all your data!
+
+□ Step 5: Test
+  └─ Check if medicines show up (should see 11 medicines)
+  └─ Check if invoices show up (should see 30 invoices)
+  └─ Try adding a test medicine
+  └─ Check if it appears on Computer 1
+
+═══════════════════════════════════════════════════════════════
+  TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+Problem: "Cannot connect to database"
+Solution:
+  ✓ Check internet connection
+  ✓ Verify .env file exists in same folder as .exe
+  ✓ Make sure .env content is correct (no extra spaces)
+
+Problem: "No data shows up"
+Solution:
+  ✓ Make sure Computer 1 has synced data to cloud first
+  ✓ Wait a few seconds for cloud to load
+  ✓ Restart the app
+
+Problem: ".env file not found"
+Solution:
+  ✓ Make sure file is named ".env" not ".env.txt"
+  ✓ In Windows Explorer: View → Show file extensions
+  ✓ Make sure .env is in SAME folder as pharmacy_app.exe
+
+═══════════════════════════════════════════════════════════════
+  MODES EXPLAINED
+═══════════════════════════════════════════════════════════════
+
+DB_MODE=cloud (Recommended for multiple computers)
+  ✓ All data in cloud only
+  ✓ Real-time sync between computers
+  ✓ Simple setup
+  ✗ Requires internet
+
+DB_MODE=sync (If you want offline capability)
+  ✓ Local database + cloud backup
+  ✓ Works offline
+  ✓ Auto-syncs when online
+  ⚠ Need manual sync between computers
+
+DB_MODE=local (No cloud, offline only)
+  ✓ Works without internet
+  ✗ No sync between computers
+  ✗ No cloud backup
+
+═══════════════════════════════════════════════════════════════
+  WHAT HAPPENS NEXT
+═══════════════════════════════════════════════════════════════
+
+After setup:
+  ✓ Both computers share the same database
+  ✓ Add medicine on Computer 1 → Appears on Computer 2
+  ✓ Create invoice on Computer 2 → Appears on Computer 1
+  ✓ All changes sync automatically through Turso cloud
+
+═══════════════════════════════════════════════════════════════
+  YOUR CREDENTIALS (Already filled in .env)
+═══════════════════════════════════════════════════════════════
+
+Database: pharmacy-faisal6184.aws-ap-northeast-1.turso.io
+Mode: cloud (recommended)
+Records synced: 81 records (11 medicines, 30 invoices, etc.)
+
+═══════════════════════════════════════════════════════════════
+  NEED HELP?
+═══════════════════════════════════════════════════════════════
+
+Read full guide: MULTI_COMPUTER_SETUP.md
+View data online: https://turso.tech/app
+Check setup: SETUP_COMPLETE.md
+
+═══════════════════════════════════════════════════════════════
+
+Done! Check all boxes above and you're ready to use KK Pharmacy
+on multiple computers! ✓
+
+═══════════════════════════════════════════════════════════════

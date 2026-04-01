@@ -1,0 +1,119 @@
+╔══════════════════════════════════════════════════════════════════╗
+║         KK PHARMACY MANAGEMENT SYSTEM - INSTALLATION GUIDE       ║
+╚══════════════════════════════════════════════════════════════════╝
+
+Thank you for choosing KK Pharmacy Management System!
+
+═══════════════════════════════════════════════════════════════════
+                        INSTALLATION STEPS
+═══════════════════════════════════════════════════════════════════
+
+STEP 1: Download the Installer
+   • Download: KKPharmacy_Setup_v1.0.0.exe
+
+STEP 2: Install the Application
+   • Right-click on the downloaded file
+   • Select "Run as administrator"
+   • If Windows shows a warning, click "More info" → "Run anyway"
+   • Follow the installation wizard
+   • Choose installation location (default is recommended)
+   • Click "Install" and wait for completion
+
+STEP 3: Launch the Application
+   • Double-click the "KK Pharmacy" icon on your Desktop
+   • Or find it in Start Menu → KK Pharmacy Management System
+
+STEP 4: Activate Your License
+   • When prompted, enter your license key
+   • License key format: KKP-2026-XXXX-1YR or KKP-2026-XXXX-LIFETIME
+   • Click "Activate"
+
+STEP 5: Login
+   • Admin Password: admin123  (Full access to all features)
+   • User Password:  user123   (Billing and Returns only)
+
+
+═══════════════════════════════════════════════════════════════════
+                         LICENSE KEYS
+═══════════════════════════════════════════════════════════════════
+
+Your License Key: ________________________________
+                  (Write your license key here)
+
+License Type:     □ 1-Year    □ Lifetime
+
+Activation Date:  ____/____/________
+
+
+════════════��══════════════════════════════════════════════════════
+                      SYSTEM REQUIREMENTS
+═══════════════════════════════════════════════════════════════════
+
+• Windows 10 or Windows 11 (64-bit)
+• 4 GB RAM minimum (8 GB recommended)
+• 500 MB free disk space
+• Screen resolution: 1366x768 or higher
+
+
+═══════════════════════════════════════════════════════════════════
+                        TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════
+
+Problem: "Windows protected your PC" message
+Solution: Click "More info" → "Run anyway"
+
+Problem: Application won't start
+Solution: Install Visual C++ Redistributable from:
+          https://aka.ms/vs/17/release/vc_redist.x64.exe
+
+Problem: License activation failed
+Solution: 
+   • Check your internet connection
+   • Verify the license key is typed correctly
+   • Ensure system date/time is correct
+   • Contact support for assistance
+
+
+═══════════════════════════════════════════════════════════════════
+                           SUPPORT
+═══════════════════════════════════════════════════════════════════
+
+For technical support, contact:
+
+   Phone:  _______________________
+   Email:  _______________________
+   WhatsApp: _____________________
+
+
+═══════════════════════════════════════════════════════════════════
+                         QUICK START
+═══════════════════════════════════════════════════════════════════
+
+After installation:
+
+1. BILLING / POS
+   • Add items to cart by searching or scanning
+   • Apply discounts if needed
+   • Process payment and print invoice
+
+2. INVENTORY
+   • Add new medicines
+   • Update stock quantities
+   • Set expiry dates and alerts
+
+3. REPORTS
+   • View daily/monthly sales
+   • Check inventory status
+   • Export reports to PDF
+
+4. SETTINGS
+   • Configure pharmacy details
+   • Set tax rates
+   • Manage passwords
+
+
+═══════════════════════════════════════════════════════════════════
+
+           Thank you for using KK Pharmacy Management System!
+
+═══════════════════════════════════════════════════════════════════

@@ -1,0 +1,13 @@
+PyQt6==6.6.1
+PyQt6-Qt6==6.6.1
+PyQt6-sip==13.6.0
+reportlab==4.0.9
+cryptography==42.0.2
+pyinstaller>=6.15.0
+pyarmor==8.5.2
+python-dotenv>=1.0.0
+schedule>=1.2.0
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-api-python-client>=2.0.0
+pyotp>=2.9.0

@@ -1,0 +1,19 @@
+[Unit]
+Description=KK Pharmacy Automatic Backup Scheduler
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=enigmatix
+Group=enigmatix
+WorkingDirectory=/home/enigmatix/kk/pharmacy_management
+Environment="PATH=/home/enigmatix/kk/.venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/home/enigmatix/kk/.venv/bin/python3 /home/enigmatix/kk/pharmacy_management/run_backup_service.py
+Restart=always
+RestartSec=30
+StandardOutput=append:/home/enigmatix/kk/pharmacy_management/backup_scheduler.log
+StandardError=append:/home/enigmatix/kk/pharmacy_management/backup_scheduler.log
+
+[Install]
+WantedBy=multi-user.target
